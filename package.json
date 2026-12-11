@@ -1,0 +1,16 @@
+{
+  "name": "MT1-LABEXAM",
+  "version": "1.0.0",
+  "description": "Vehicle Management Web Application - MT1 Lab Examination",
+  "main": "httpServer.js",
+  "scripts": {
+    "start:http": "node httpServer.js",
+    "start:express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "keywords": ["nodejs", "express", "lab-exam", "vehicle-management"],
+  "author": "",
+  "license": "MIT"
+}
